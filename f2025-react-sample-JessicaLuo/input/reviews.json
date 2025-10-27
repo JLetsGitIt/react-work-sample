@@ -1,0 +1,1181 @@
+[
+  {
+    "id": 1,
+    "rating": 4,
+    "pay": 35,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 5,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "rating": 5,
+    "pay": 32.57,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 16,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "rating": 5,
+    "pay": 48.49,
+    "coop": 3,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 33,
+    "date": "2024-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "rating": 4,
+    "pay": 23.84,
+    "coop": 1,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 13,
+    "date": "2022-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "rating": 3,
+    "pay": 37.61,
+    "coop": 2,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 4,
+    "date": "2022-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "rating": 3,
+    "pay": 31.66,
+    "coop": 1,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "rating": 3,
+    "pay": 33.5,
+    "coop": 2,
+    "description": "Monitored network traffic and conducted vulnerability assessments.",
+    "roleId": 32,
+    "date": "2023-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "rating": 4,
+    "pay": 58.81,
+    "coop": 3,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 7,
+    "date": "2024-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "rating": 4,
+    "pay": 45.8,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 16,
+    "date": "2020-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "rating": 5,
+    "pay": 45.3,
+    "coop": 2,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 27,
+    "date": "2021-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "rating": 3,
+    "pay": 40.57,
+    "coop": 3,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 29,
+    "date": "2020-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "rating": 4,
+    "pay": 27.06,
+    "coop": 4,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 33,
+    "date": "2023-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "rating": 5,
+    "pay": 50.18,
+    "coop": 1,
+    "description": "Monitored network traffic and conducted vulnerability assessments.",
+    "roleId": 32,
+    "date": "2021-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "rating": 3,
+    "pay": 21.67,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 18,
+    "date": "2024-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "rating": 3,
+    "pay": 30.19,
+    "coop": 3,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2023-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "rating": 4,
+    "pay": 30.41,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 18,
+    "date": "2020-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "rating": 3,
+    "pay": 34.67,
+    "coop": 2,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 43,
+    "date": "2021-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "rating": 3,
+    "pay": 37.44,
+    "coop": 3,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 9,
+    "date": "2021-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "rating": 5,
+    "pay": 24.88,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 30,
+    "date": "2022-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "rating": 3,
+    "pay": 37.27,
+    "coop": 2,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 7,
+    "date": "2024-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 21,
+    "rating": 5,
+    "pay": 39.62,
+    "coop": 1,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 1,
+    "date": "2020-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 22,
+    "rating": 3,
+    "pay": 30.48,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 16,
+    "date": "2021-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 23,
+    "rating": 4,
+    "pay": 46.03,
+    "coop": 1,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 50,
+    "date": "2020-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 24,
+    "rating": 3,
+    "pay": 37.42,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 36,
+    "date": "2023-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 25,
+    "rating": 4,
+    "pay": 34.19,
+    "coop": 3,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 48,
+    "date": "2022-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 26,
+    "rating": 5,
+    "pay": 57.13,
+    "coop": 1,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 41,
+    "date": "2020-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 27,
+    "rating": 3,
+    "pay": 29.36,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 3,
+    "date": "2024-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 28,
+    "rating": 4,
+    "pay": 58.99,
+    "coop": 3,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 9,
+    "date": "2023-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 29,
+    "rating": 5,
+    "pay": 57.56,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 28,
+    "date": "2022-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 30,
+    "rating": 3,
+    "pay": 36.07,
+    "coop": 2,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 14,
+    "date": "2023-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 31,
+    "rating": 5,
+    "pay": 26.85,
+    "coop": 3,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 34,
+    "date": "2021-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 32,
+    "rating": 3,
+    "pay": 28.28,
+    "coop": 4,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 6,
+    "date": "2023-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 33,
+    "rating": 5,
+    "pay": 47.96,
+    "coop": 1,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2024-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 34,
+    "rating": 4,
+    "pay": 22.17,
+    "coop": 2,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 8,
+    "date": "2021-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 35,
+    "rating": 4,
+    "pay": 28.59,
+    "coop": 3,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 50,
+    "date": "2022-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 36,
+    "rating": 3,
+    "pay": 26.79,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 10,
+    "date": "2020-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 37,
+    "rating": 3,
+    "pay": 23.86,
+    "coop": 2,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 20,
+    "date": "2023-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 38,
+    "rating": 5,
+    "pay": 33.94,
+    "coop": 3,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 46,
+    "date": "2023-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 39,
+    "rating": 4,
+    "pay": 20.44,
+    "coop": 1,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 31,
+    "date": "2023-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 40,
+    "rating": 5,
+    "pay": 48.2,
+    "coop": 2,
+    "description": "Wrote specs and coordinated with engineering teams.",
+    "roleId": 21,
+    "date": "2021-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 41,
+    "rating": 4,
+    "pay": 50.1,
+    "coop": 3,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 39,
+    "date": "2020-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 42,
+    "rating": 4,
+    "pay": 51.33,
+    "coop": 1,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 36,
+    "date": "2021-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 43,
+    "rating": 4,
+    "pay": 34.91,
+    "coop": 2,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 34,
+    "date": "2020-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 44,
+    "rating": 4,
+    "pay": 23.7,
+    "coop": 3,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 12,
+    "date": "2023-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "rating": 4,
+    "pay": 36.2,
+    "coop": 1,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 35,
+    "date": "2021-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 46,
+    "rating": 4,
+    "pay": 23.41,
+    "coop": 2,
+    "description": "Wrote specs and coordinated with engineering teams.",
+    "roleId": 45,
+    "date": "2024-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 47,
+    "rating": 5,
+    "pay": 53.52,
+    "coop": 3,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 23,
+    "date": "2024-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 48,
+    "rating": 5,
+    "pay": 42.45,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 42,
+    "date": "2020-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 49,
+    "rating": 5,
+    "pay": 55.18,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 49,
+    "date": "2021-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 50,
+    "rating": 4,
+    "pay": 22.22,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 28,
+    "date": "2024-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 51,
+    "rating": 4,
+    "pay": 54.42,
+    "coop": 2,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2024-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 52,
+    "rating": 3,
+    "pay": 59.71,
+    "coop": 1,
+    "description": "Monitored network traffic and conducted vulnerability assessments.",
+    "roleId": 47,
+    "date": "2021-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 53,
+    "rating": 5,
+    "pay": 23.35,
+    "coop": 1,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 35,
+    "date": "2020-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 54,
+    "rating": 3,
+    "pay": 35.43,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 46,
+    "date": "2024-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 55,
+    "rating": 3,
+    "pay": 55.33,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 8,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 56,
+    "rating": 3,
+    "pay": 29.26,
+    "coop": 2,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 43,
+    "date": "2023-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 57,
+    "rating": 3,
+    "pay": 59.09,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 40,
+    "date": "2021-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 58,
+    "rating": 5,
+    "pay": 55.57,
+    "coop": 2,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 39,
+    "date": "2020-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 59,
+    "rating": 3,
+    "pay": 30.56,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 39,
+    "date": "2020-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 60,
+    "rating": 4,
+    "pay": 27.03,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 18,
+    "date": "2023-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 61,
+    "rating": 5,
+    "pay": 46.74,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 40,
+    "date": "2024-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 62,
+    "rating": 4,
+    "pay": 41.11,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 12,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 63,
+    "rating": 4,
+    "pay": 45.58,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 30,
+    "date": "2024-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 64,
+    "rating": 5,
+    "pay": 51.02,
+    "coop": 2,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 5,
+    "date": "2023-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 65,
+    "rating": 3,
+    "pay": 39.24,
+    "coop": 1,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 13,
+    "date": "2021-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 66,
+    "rating": 4,
+    "pay": 51.46,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 38,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 67,
+    "rating": 5,
+    "pay": 48.3,
+    "coop": 3,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 35,
+    "date": "2020-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 68,
+    "rating": 4,
+    "pay": 30.01,
+    "coop": 1,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 43,
+    "date": "2023-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 69,
+    "rating": 4,
+    "pay": 27.73,
+    "coop": 1,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 36,
+    "date": "2022-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 70,
+    "rating": 4,
+    "pay": 38.76,
+    "coop": 2,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 24,
+    "date": "2021-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 71,
+    "rating": 3,
+    "pay": 22.81,
+    "coop": 1,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 15,
+    "date": "2024-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 72,
+    "rating": 5,
+    "pay": 20.75,
+    "coop": 2,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 24,
+    "date": "2022-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 73,
+    "rating": 5,
+    "pay": 39.38,
+    "coop": 3,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 6,
+    "date": "2022-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 74,
+    "rating": 5,
+    "pay": 38.62,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 33,
+    "date": "2020-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 75,
+    "rating": 3,
+    "pay": 27.79,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 36,
+    "date": "2021-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 76,
+    "rating": 4,
+    "pay": 37.86,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 42,
+    "date": "2022-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 77,
+    "rating": 5,
+    "pay": 48.37,
+    "coop": 2,
+    "description": "Monitored network traffic and conducted vulnerability assessments.",
+    "roleId": 47,
+    "date": "2022-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 78,
+    "rating": 4,
+    "pay": 27.56,
+    "coop": 3,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 26,
+    "date": "2024-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 79,
+    "rating": 3,
+    "pay": 36.14,
+    "coop": 4,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 24,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 80,
+    "rating": 3,
+    "pay": 26.18,
+    "coop": 1,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 27,
+    "date": "2021-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 81,
+    "rating": 4,
+    "pay": 31,
+    "coop": 2,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 43,
+    "date": "2022-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 82,
+    "rating": 5,
+    "pay": 26.39,
+    "coop": 3,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 35,
+    "date": "2021-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 83,
+    "rating": 5,
+    "pay": 40.72,
+    "coop": 4,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 37,
+    "date": "2023-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 84,
+    "rating": 5,
+    "pay": 56.38,
+    "coop": 5,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 46,
+    "date": "2022-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 85,
+    "rating": 3,
+    "pay": 46.37,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 4,
+    "date": "2021-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 86,
+    "rating": 5,
+    "pay": 40.91,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 49,
+    "date": "2022-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 87,
+    "rating": 4,
+    "pay": 56.52,
+    "coop": 3,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 6,
+    "date": "2021-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 88,
+    "rating": 4,
+    "pay": 26.56,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 26,
+    "date": "2020-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 89,
+    "rating": 5,
+    "pay": 24.5,
+    "coop": 2,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 50,
+    "date": "2020-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 90,
+    "rating": 5,
+    "pay": 46.92,
+    "coop": 1,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 37,
+    "date": "2020-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 91,
+    "rating": 5,
+    "pay": 59.87,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 29,
+    "date": "2024-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 92,
+    "rating": 3,
+    "pay": 48.79,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 16,
+    "date": "2020-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 93,
+    "rating": 5,
+    "pay": 38.47,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 46,
+    "date": "2021-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 94,
+    "rating": 3,
+    "pay": 41.54,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 42,
+    "date": "2023-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 95,
+    "rating": 3,
+    "pay": 29.64,
+    "coop": 2,
+    "description": "Designed wireframes and ran user research sessions.",
+    "roleId": 22,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 96,
+    "rating": 3,
+    "pay": 57.48,
+    "coop": 3,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2022-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 97,
+    "rating": 3,
+    "pay": 23.02,
+    "coop": 1,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 1,
+    "date": "2021-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 98,
+    "rating": 4,
+    "pay": 23.33,
+    "coop": 2,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 24,
+    "date": "2023-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 99,
+    "rating": 4,
+    "pay": 36.8,
+    "coop": 3,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 23,
+    "date": "2020-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 100,
+    "rating": 5,
+    "pay": 56.34,
+    "coop": 4,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 10,
+    "date": "2022-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 101,
+    "rating": 4,
+    "pay": 32.5,
+    "coop": 1,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 2,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 102,
+    "rating": 4,
+    "pay": 34.43,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 29,
+    "date": "2024-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 103,
+    "rating": 3,
+    "pay": 20.2,
+    "coop": 1,
+    "description": "Monitored network traffic and conducted vulnerability assessments.",
+    "roleId": 47,
+    "date": "2022-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 104,
+    "rating": 3,
+    "pay": 32.01,
+    "coop": 1,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 33,
+    "date": "2023-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 105,
+    "rating": 4,
+    "pay": 37.52,
+    "coop": 2,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 7,
+    "date": "2020-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 106,
+    "rating": 3,
+    "pay": 21.44,
+    "coop": 3,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 26,
+    "date": "2022-06-01T04:00:00.000Z"
+  },
+  {
+    "id": 107,
+    "rating": 3,
+    "pay": 55.36,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 42,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 108,
+    "rating": 5,
+    "pay": 45.84,
+    "coop": 2,
+    "description": "Gathered requirements and supported project planning.",
+    "roleId": 15,
+    "date": "2021-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 109,
+    "rating": 5,
+    "pay": 29.92,
+    "coop": 3,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 44,
+    "date": "2022-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 110,
+    "rating": 5,
+    "pay": 46.39,
+    "coop": 4,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 7,
+    "date": "2023-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 111,
+    "rating": 4,
+    "pay": 20.93,
+    "coop": 1,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 50,
+    "date": "2020-12-01T05:00:00.000Z"
+  },
+  {
+    "id": 112,
+    "rating": 4,
+    "pay": 58.88,
+    "coop": 2,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 3,
+    "date": "2022-07-01T04:00:00.000Z"
+  },
+  {
+    "id": 113,
+    "rating": 5,
+    "pay": 39.31,
+    "coop": 1,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 29,
+    "date": "2022-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 114,
+    "rating": 5,
+    "pay": 56.39,
+    "coop": 2,
+    "description": "Analyzed KPIs and created dashboards for business insights.",
+    "roleId": 38,
+    "date": "2023-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 115,
+    "rating": 3,
+    "pay": 29.87,
+    "coop": 1,
+    "description": "Deployed infrastructure using IaC tools.",
+    "roleId": 26,
+    "date": "2022-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 116,
+    "rating": 5,
+    "pay": 47.18,
+    "coop": 2,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 6,
+    "date": "2020-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 117,
+    "rating": 4,
+    "pay": 38.23,
+    "coop": 1,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 36,
+    "date": "2023-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 118,
+    "rating": 5,
+    "pay": 32.18,
+    "coop": 2,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 1,
+    "date": "2023-04-01T04:00:00.000Z"
+  },
+  {
+    "id": 119,
+    "rating": 5,
+    "pay": 21.23,
+    "coop": 1,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 42,
+    "date": "2021-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 120,
+    "rating": 5,
+    "pay": 28.68,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 44,
+    "date": "2022-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 121,
+    "rating": 4,
+    "pay": 35.64,
+    "coop": 3,
+    "description": "Trained ML models and presented findings to the team.",
+    "roleId": 48,
+    "date": "2020-08-01T04:00:00.000Z"
+  },
+  {
+    "id": 122,
+    "rating": 5,
+    "pay": 26.84,
+    "coop": 1,
+    "description": "Built and maintained web features end-to-end.",
+    "roleId": 1,
+    "date": "2024-01-01T05:00:00.000Z"
+  },
+  {
+    "id": 123,
+    "rating": 3,
+    "pay": 23.27,
+    "coop": 2,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 27,
+    "date": "2023-10-01T04:00:00.000Z"
+  },
+  {
+    "id": 124,
+    "rating": 4,
+    "pay": 31.81,
+    "coop": 3,
+    "description": "Wrote test cases and performed manual and automated testing.",
+    "roleId": 5,
+    "date": "2020-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 125,
+    "rating": 4,
+    "pay": 22.2,
+    "coop": 4,
+    "description": "Built data pipelines and improved ETL workflows.",
+    "roleId": 49,
+    "date": "2020-11-01T04:00:00.000Z"
+  },
+  {
+    "id": 126,
+    "rating": 4,
+    "pay": 56.34,
+    "coop": 5,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 30,
+    "date": "2023-02-01T05:00:00.000Z"
+  },
+  {
+    "id": 127,
+    "rating": 4,
+    "pay": 28.7,
+    "coop": 1,
+    "description": "Developed firmware and tested on hardware prototypes.",
+    "roleId": 19,
+    "date": "2022-09-01T04:00:00.000Z"
+  },
+  {
+    "id": 128,
+    "rating": 5,
+    "pay": 23.77,
+    "coop": 2,
+    "description": "Wrote specs and coordinated with engineering teams.",
+    "roleId": 21,
+    "date": "2023-03-01T05:00:00.000Z"
+  },
+  {
+    "id": 129,
+    "rating": 4,
+    "pay": 40.68,
+    "coop": 1,
+    "description": "Worked on system integration and requirements validation.",
+    "roleId": 43,
+    "date": "2021-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 130,
+    "rating": 4,
+    "pay": 20.14,
+    "coop": 2,
+    "description": "Designed PCB layouts and tested circuits.",
+    "roleId": 16,
+    "date": "2023-05-01T04:00:00.000Z"
+  },
+  {
+    "id": 131,
+    "rating": 5,
+    "pay": 53.94,
+    "coop": 3,
+    "description": "Automated CI/CD pipelines and monitored systems.",
+    "roleId": 14,
+    "date": "2024-02-01T05:00:00.000Z"
+  }
+]

@@ -1,0 +1,518 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Moth and Butterfly Challenge API",
+    "description": "API Endpoints for Cooper Server. This API provides services for students to share and access internship and co-op data, helping them make informed career decisions.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8080/v1",
+      "description": "Test API Server"
+    },
+    {
+      "url": "https://recruitment.sandboxnu.com/cooper/",
+      "description": "Moth Challenge API Server"
+    }
+  ],
+  "tags": [
+    {
+      "name": "reviews",
+      "description": "Operations for submitting and viewing company/role reviews and compensation data. Reviews form the core dataset that powers the salary trends and insights."
+    },
+    {
+      "name": "role",
+      "description": "Operations for accessing aggregated compensation data by role, including trend analysis across co-op levels."
+    }
+  ],
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": [
+          "code",
+          "message"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Error code identifying the type of error"
+          },
+          "message": {
+            "type": "string",
+            "description": "Human-readable error message"
+          }
+        }
+      },
+      "Role": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "company": {
+            "type": "string"
+          }
+        }
+      },
+      "RoleArray": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/Role"
+        }
+      },
+      "ReviewRequest": {
+        "type": "object",
+        "required": [
+          "rating",
+          "pay",
+          "coop",
+          "description",
+          "roleId"
+        ],
+        "properties": {
+          "rating": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 5,
+            "description": "Rating from 1 to 5"
+          },
+          "pay": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Salary/compensation amount"
+          },
+          "coop": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3,
+            "description": "Co-op level (1, 2, or 3)"
+          },
+          "description": {
+            "type": "string",
+            "description": "Review text describing the experience"
+          },
+          "roleId": {
+            "type": "integer",
+            "description": "ID of the role being reviewed"
+          }
+        }
+      },
+      "ReviewResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "rating": {
+            "type": "number"
+          },
+          "pay": {
+            "type": "number"
+          },
+          "coop": {
+            "type": "integer"
+          },
+          "description": {
+            "type": "string"
+          },
+          "roleId": {
+            "type": "integer"
+          },
+          "date": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    }
+  },
+  "paths": {
+    "/role": {
+      "get": {
+        "tags": [
+          "role"
+        ],
+        "summary": "Get all roles",
+        "description": "Retrieves a list of all roles available in the system. Each role includes its ID, title, and company.",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoleArray"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/role/{id}": {
+      "get": {
+        "tags": [
+          "role"
+        ],
+        "summary": "Get a role by ID",
+        "description": "Retrieves details for a specific role by its ID. If the role does not exist, a 404 error is returned.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            },
+            "description": "ID of the role to retrieve"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Role"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Role not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/role/trend/{id}": {
+      "get": {
+        "tags": [
+          "role"
+        ],
+        "summary": "Get salary trend data for a specific role",
+        "description": "Provides comprehensive salary analytics for a specific role. This endpoint aggregates all review data for a role and calculates key salary metrics including percentiles (50th, 75th, 90th) grouped by year and progression across co-op levels (1, 2, 3).",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            },
+            "description": "ID of the role to get trends for"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "roleId": {
+                      "type": "integer"
+                    },
+                    "roleTitle": {
+                      "type": "string"
+                    },
+                    "salaryPercentiles": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "year": {
+                            "type": "integer"
+                          },
+                          "p50": {
+                            "type": "number"
+                          },
+                          "p75": {
+                            "type": "number"
+                          },
+                          "p90": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "levelProgression": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "coopLevel": {
+                            "type": "integer",
+                            "enum": [
+                              1,
+                              2,
+                              3
+                            ],
+                            "description": "Co-op level (1, 2, or 3)"
+                          },
+                          "medianSalary": {
+                            "type": "number"
+                          },
+                          "salaryRange": {
+                            "type": "object",
+                            "properties": {
+                              "min": {
+                                "type": "number"
+                              },
+                              "max": {
+                                "type": "number"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "sampleSize": {
+                      "type": "integer",
+                      "description": "Number of reviews used for this analysis"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Role not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reviews": {
+      "post": {
+        "tags": [
+          "reviews"
+        ],
+        "summary": "Create a new review",
+        "description": "Submit a new review for a role including compensation data, rating, and description.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReviewRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reviews/{roleId}": {
+      "get": {
+        "tags": [
+          "reviews"
+        ],
+        "summary": "Get reviews for a specific role",
+        "description": "Retrieves all reviews for a specific role ID.",
+        "parameters": [
+          {
+            "name": "roleId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            },
+            "description": "ID of the role to get reviews for"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReviewResponse"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reviews/list": {
+      "get": {
+        "tags": [
+          "reviews"
+        ],
+        "summary": "Get paginated list of reviews",
+        "description": "Retrieves a paginated list of all reviews with optional page and limit parameters.",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 1,
+              "minimum": 1
+            },
+            "description": "Page number"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 10,
+              "minimum": 1
+            },
+            "description": "Number of items per page"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "reviews": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "roleId": {
+                            "type": "integer"
+                          },
+                          "rating": {
+                            "type": "number"
+                          },
+                          "pay": {
+                            "type": "number"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "coop": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    },
+                    "pagination": {
+                      "type": "object",
+                      "properties": {
+                        "total_items": {
+                          "type": "integer"
+                        },
+                        "current_items": {
+                          "type": "integer"
+                        },
+                        "total_pages": {
+                          "type": "integer"
+                        },
+                        "current_page": {
+                          "type": "integer"
+                        },
+                        "prev_page": {
+                          "type": "string",
+                          "nullable": true
+                        },
+                        "next_page": {
+                          "type": "string",
+                          "nullable": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "integer"
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
